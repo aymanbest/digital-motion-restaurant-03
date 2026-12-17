@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"restaurant-03","name":"Ombrelle","niche":{"en":"Restaurants & cafés","fr":"Restaurants & cafés","ar":"المطاعم والمقاهي"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
